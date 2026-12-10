@@ -1,16 +1,23 @@
-## Hi there 👋
+# 屈梦娜 · Mengna Qu
 
-<!--
-**qmn-nana/qmn-nana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**室内空间设计 · 平面设计**  
+Interior & Graphic Design
 
-Here are some ideas to get you started:
+我关注日常使用中的动线、光线与材料，也用版式梳理复杂的图文信息。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[**浏览完整作品集 →**](https://qmn-nana.github.io/)
+
+[![素韵别墅的客厅效果图](https://qmn-nana.github.io/assets/suyun-polished.webp)](https://qmn-nana.github.io/#project/suyun)
+
+<sub>素韵 · 别墅居住空间设计，效果图经 AI 辅助美化。</sub>
+
+## 项目选览
+
+| 方向 | 内容 |
+| --- | --- |
+| [居住空间](https://qmn-nana.github.io/#residential) | 雅居小型住宅与素韵别墅，包含空间效果图和平面布置图 |
+| [商业空间](https://qmn-nana.github.io/#commercial) | 晋味宋坊餐厅与汉服专卖店，从空间布局到材质和场景表现 |
+| [平面设计](https://qmn-nana.github.io/#graphic) | 山西革命故事手册与艺术设计考察展板 |
+| [展板设计](https://qmn-nana.github.io/#boards) | 住宅、餐饮、零售与实地考察的五份展板 |
+
+**常用工具**　AutoCAD · SketchUp · 3ds Max · D5 · Photoshop
